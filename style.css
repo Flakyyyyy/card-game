@@ -1,0 +1,56 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+.start-screen {
+  margin-top: 50px;
+}
+
+.info {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.board {
+  display: grid;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+/* карточки */
+.card {
+  width: 70px;
+  height: 70px;
+  background: #444;
+  color: transparent;
+  font-size: 26px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.card.open {
+  background: #4CAF50;
+  color: white;
+}
+
+.card.matched {
+  background: #2ecc71;
+  color: white;
+  cursor: default;
+}
+
+.win-screen {
+  margin-top: 50px;
+}

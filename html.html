@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Игра в пары</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="start-screen">
+  <h1>Игра в пары</h1>
+  <p>Количество пар (2–10)</p>
+  <input type="number" id="pairCount" min="2" max="10" value="4">
+  <br><br>
+  <button id="startBtn">Начать</button>
+</div>
+
+<div class="game-container hidden">
+  <div class="info">
+    ⏱ Время: <span id="timer">0</span> |
+    🎯 Попытки: <span id="attempts">0</span> |
+    ❌ Ошибки: <span id="mistakes">0</span>
+  </div>
+
+  <div id="gameBoard" class="board"></div>
+</div>
+
+<div class="win-screen hidden">
+  <h2>Победа 🎉</h2>
+  <p>⏱ Время: <span id="finalTime"></span></p>
+  <p>🎯 Попытки: <span id="finalAttempts"></span></p>
+  <p>❌ Ошибки: <span id="finalMistakes"></span></p>
+  <p>📊 Точность: <span id="accuracy"></span></p>
+  <p>🏆 Рекорд: <span id="bestTime"></span></p>
+  <button id="restartBtn">Играть снова</button>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>
